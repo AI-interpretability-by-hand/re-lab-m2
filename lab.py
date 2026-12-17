@@ -1,10 +1,6 @@
 """M2 · When does a backup head take over?"""
 
 
-def todo(name):
-    raise NotImplementedError(f"Complete {name} in lab.py · 请在 lab.py 补全 {name}")
-
-
 def M2():
     # M2 · When does a backup head take over?
 
@@ -25,8 +21,7 @@ def M2():
         interaction = (no_a - neither) - (clean - no_b)
         b0 = run(dynamic)[1]
         frozen = run(dynamic, drop_a=True, replay=b0)[0]
-        # TODO repair · See README.md for the exercise.
-        repair = todo("repair")
+        repair = no_a - frozen
         assert scores == [3, 2, 3, 0]
         assert interaction == 2
         assert repair == (2 if dynamic else 0)
